@@ -1,0 +1,116 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Contact" description="Contact Screenbound Compass for corrections, contributions, or takedown requests.">
+  <div class="panel hero">
+    <span class="eyebrow"><span class="dot"></span> Corrections</span>
+    <h1>Contact &amp;<br/>Corrections</h1>
+    <p class="lead">Submit corrections, verified contributions, or takedown requests. All corrections are verified against official sources before publishing.</p>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>What we accept</h2>
+    </div>
+    <div class="can-cannot">
+      <div class="can-card">
+        <h3>✓ Accepted submissions</h3>
+        <ul>
+          <li>Corrections to published facts with the official source URL</li>
+          <li>Verified control observations from hands-on demo play (your own observations, not copied)</li>
+          <li>Verified puzzle notes from hands-on demo play (your own observations only)</li>
+          <li>Takedown requests for content that infringes your rights</li>
+          <li>Platform / release date corrections from official store pages</li>
+        </ul>
+      </div>
+      <div class="cannot-card">
+        <h3>✗ Not accepted</h3>
+        <ul>
+          <li>Walkthrough routes copied from YouTube videos or other guide sites</li>
+          <li>Puzzle solutions extracted from third-party guides</li>
+          <li>Active code values without in-game verification</li>
+          <li>Secondhand or community-hearsay observations</li>
+          <li>Unverified "this is wrong" claims without a source</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>How to submit</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7; margin-bottom: 14px;">
+      This fast-test site does not yet have a public form. To submit a correction or contribution:
+    </p>
+    <ol style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 14px; padding-left: 20px; display: grid; gap: 8px;">
+      <li>Identify the specific page and claim ID (if known)</li>
+      <li>Provide the official source URL that supports the correction</li>
+      <li>Describe what is wrong and what the correct information is</li>
+      <li>For verified contributions: describe your direct in-game observation (not someone else's)</li>
+    </ol>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7; margin-bottom: 14px;">
+      Submit through the appropriate channel when this site is deployed. We do not have a public contact form in the current fast-test build.
+    </p>
+    <p style="font-size: 13px; color: var(--quiet);">
+      Note: This site is a pre-release fast-test build. A proper contact mechanism will be added when the site moves to a more formal deployment stage.
+    </p>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Verification process</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7; margin-bottom: 14px;">
+      All corrections go through this process before any page is updated:
+    </p>
+    <div class="check-list">
+      <div class="check-item done">
+        <div class="check-num">1</div>
+        <div class="check-text">
+          <strong>Source check</strong>
+          <p>We re-check the submitted correction against the official source cited</p>
+        </div>
+      </div>
+      <div class="check-item pending">
+        <div class="check-num">2</div>
+        <div class="check-text">
+          <strong>Cross-check</strong>
+          <p>We verify against a second official source if available</p>
+        </div>
+      </div>
+      <div class="check-item pending">
+        <div class="check-num">3</div>
+        <div class="check-text">
+          <strong>Page update</strong>
+          <p>If verified, we update the page and update the last-checked date</p>
+        </div>
+      </div>
+      <div class="check-item hold">
+        <div class="check-num">4</div>
+        <div class="check-text">
+          <strong>Notification</strong>
+          <p>We do not currently have a user-facing update notification system — this will be added in a later build</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Takedown requests</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7; margin-bottom: 14px;">
+      If you believe content on this site infringes your rights (trademark, copyright, or other), please contact us with:
+    </p>
+    <ul style="font-size: 14px; color: var(--muted); line-height: 1.75; padding-left: 20px; display: grid; gap: 8px;">
+      <li>The specific URL and content that is alleged to infringe</li>
+      <li>Your contact information</li>
+      <li>A statement that you are the rights holder or authorized to act on behalf of the rights holder</li>
+    </ul>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7; margin-top: 14px;">
+      We respond to valid takedown requests promptly and do not charge any fee for this process.
+    </p>
+  </div>
+</Base>

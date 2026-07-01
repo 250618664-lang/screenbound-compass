@@ -1,0 +1,136 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+---
+
+<Base title="Editorial Policy" description="Editorial and testing policy for Screenbound Compass — how facts are verified, sourced, and corrected.">
+  <div class="panel hero">
+    <span class="eyebrow"><span class="dot"></span> Standards</span>
+    <h1>Editorial &amp;<br/>Testing Policy</h1>
+    <p class="lead">How this site selects, verifies, and publishes game guide content. No invented facts. No copied routes.</p>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Core Principles</h2>
+    </div>
+    <div class="status-grid">
+      <div class="status-card good">
+        <h3>Source-backed only</h3>
+        <p>Every published fact must come from a listed source in source-log.csv. No exceptions.</p>
+      </div>
+      <div class="status-card good">
+        <h3>No hands-on claim inflation</h3>
+        <p>We do not claim to have tested what we have not tested. Every page shows its verification status.</p>
+      </div>
+      <div class="status-card info">
+        <h3>Original structure</h3>
+        <p>Pages are written in our own structure. YouTube walkthroughs, other guide sites, and press articles are used as leads only — never copied.</p>
+      </div>
+      <div class="status-card warn">
+        <h3>Active correction pipeline</h3>
+        <p>When a player submits a verified correction, we re-check against official sources before updating.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Verification Status Labels</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 14px;">
+      Every content page shows one of these labels at the top:
+    </p>
+    <div class="check-list">
+      <div class="check-item done">
+        <div class="check-num">A</div>
+        <div class="check-text">
+          <strong>official-confirmed</strong>
+          <p>Verified against official sources only (official site, official store pages, official API). No hands-on testing required for these facts.</p>
+        </div>
+        <span class="check-badge good">Highest confidence</span>
+      </div>
+      <div class="check-item done">
+        <div class="check-num">B</div>
+        <div class="check-text">
+          <strong>source-backed-not-tested</strong>
+          <p>Built from official sources but describes something that requires hands-on testing (e.g., exact controls). Clearly labeled as not tested.</p>
+        </div>
+        <span class="check-badge warn">Partial confidence</span>
+      </div>
+      <div class="check-item pending">
+        <div class="check-num">C</div>
+        <div class="check-text">
+          <strong>limited-official-plus-unverified</strong>
+          <p>Mix of official-source facts and player-pain leads. Some specific tips or observations require hands-on testing.</p>
+        </div>
+        <span class="check-badge warn">Partial confidence</span>
+      </div>
+      <div class="check-item pending">
+        <div class="check-num">D</div>
+        <div class="check-text">
+          <strong>status-page</strong>
+          <p>Tracks external source status (e.g., release date from press). Explicitly not final facts — requires same-day re-check.</p>
+        </div>
+        <span class="check-badge info">Track only</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>What Never Gets Published</h2>
+    </div>
+    <div class="can-cannot">
+      <div class="cannot-card">
+        <h3>✗ Permanently blocked</h3>
+        <ul>
+          <li>Exact puzzle solutions or step-by-step walkthrough routes</li>
+          <li>Copied YouTube walkthrough structure, captions, or step sequences</li>
+          <li>Tier lists, best builds, best classes without systematic hands-on testing</li>
+          <li>Active code values without in-game verification</li>
+          <li>Best route, fastest route, or all secrets without complete run verification</li>
+          <li>Official screenshots, Steam capsule images, press kit photos</li>
+          <li>YouTube video frames or thumbnails</li>
+          <li>Invented facts about game mechanics, stats, or数值</li>
+        </ul>
+      </div>
+      <div class="can-card">
+        <h3>✓ Conditionally blocked until tested</h3>
+        <ul>
+          <li>Specific control bindings — allowed as "pending" with clear "not tested" label</li>
+          <li>Puzzle help — allowed as meta-level checklist, not solution steps</li>
+          <li>Beginner tips — allowed as spoiler-light conceptual tips, not specific routes</li>
+          <li>Release dates — allowed as press-sourced status with re-check warning</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Correction Process</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7; margin-bottom: 14px;">
+      If a player submits a correction or a verified contribution:
+    </p>
+    <ol style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 14px; padding-left: 20px; display: grid; gap: 8px;">
+      <li>We re-check the claim against the relevant official source</li>
+      <li>If the official source supports the correction, we update the page</li>
+      <li>If hands-on testing is needed, we mark the claim as "pending" with a clear "needs playtest" label</li>
+      <li>We do not publish submitted walkthroughs or route descriptions verbatim — they must be re-interpreted through the official mechanic lens</li>
+    </ol>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7;">
+      We do not accept contributions that were copied from YouTube, other guide sites, or Discord/Reddit posts. We accept direct in-game observations only.
+    </p>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Policy Updates</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7;">
+      This editorial policy is versioned and reviewed when the site moves from fast-test to a more formal status. The current version is v0.1 — Fast-Test. Last reviewed: {SITE.lastChecked}.
+    </p>
+  </div>
+</Base>

@@ -1,0 +1,206 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+---
+
+<Base title="Release Date & Platforms" description="Screenbound planned release date and confirmed platform presence — from press sources, requires official re-check.">
+  <div class="evidence-badge" style="margin-bottom: 20px;">
+    <span class="dot info"></span>
+    <strong>Unofficial Guide</strong>
+    <span>·</span>
+    <span>Status Page</span>
+    <span>·</span>
+    <span>Press sources + platform pages</span>
+    <span>·</span>
+    <span>NOT final — re-check official stores before treating as fact</span>
+    <span>·</span>
+    <span>Last checked {SITE.lastChecked}</span>
+    <span>·</span>
+    <span>Version: pre-release</span>
+  </div>
+
+  <div class="panel hero">
+    <span class="eyebrow"><span class="dot info"></span> Release &amp; Platforms</span>
+    <h1>Release Date<br/>&amp; Platforms</h1>
+    <p class="lead">Current status of Screenbound's planned launch date and platform availability, based on press reports and platform store pages. This is a status tracker, not a confirmed fact page — re-check official stores before treating any date as final.</p>
+  </div>
+
+  <!-- Release Date -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Planned Launch Date</h2>
+    </div>
+    <div class="status-card warn full" style="margin-bottom: 14px;">
+      <h3>⚠ Re-check required before treating as final</h3>
+      <p>The date below comes from press reports (Gematsu, Engadget). It has not been confirmed against the official Steam store or the screenboundgame.com homepage on the same day you are reading this. Always verify against current official store pages.</p>
+    </div>
+    <div class="status-grid" style="margin-bottom: 14px;">
+      <div class="status-card warn">
+        <h3>Press-Reported Date</h3>
+        <p style="font-size: 20px; font-weight: 800; color: var(--accent);">September 10, 2026</p>
+        <p>From: Gematsu (June 2026) and Engadget (June 2026)</p>
+      </div>
+      <div class="status-card info">
+        <h3>Confidence</h3>
+        <p>needs_official_confirmation</p>
+        <p>Claim ID: screenbound-release-001</p>
+      </div>
+    </div>
+    <p style="font-size: 13px; color: var(--quiet);">
+      <strong>Action:</strong> Before treating September 10, 2026 as fact, check the official Steam store page and screenboundgame.com directly. If the dates differ from what is shown here, please submit a correction via the contact page.
+    </p>
+    <div class="source-card" style="margin-top: 14px;">
+      <h3>Press Sources</h3>
+      <div class="source-row">
+        <strong>Gematsu</strong>
+        <span><a href="https://www.gematsu.com/2026/06/screenbound-launches-september-10" style="color: var(--accent);" target="_blank" rel="noopener">gematsu.com/2026/06/screenbound-launches-september-10</a> — screenbound-gematsu-2026-06 · C-level press</span>
+      </div>
+      <div class="source-row">
+        <strong>Engadget</strong>
+        <span><a href="https://www.engadget.com/gaming/screenbound-is-coming-to-pc-xbox-playstation-and-switch-on-september-10-170049719.html" style="color: var(--accent);" target="_blank" rel="noopener">engadget.com (same article)</a> — screenbound-engadget-2026-06 · C-level press</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Platforms -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Confirmed Platform Presence</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 14px;">
+      Platform store pages have been confirmed for Steam, Xbox, and PlayStation. Nintendo Switch presence is reported by press but requires direct verification against the Nintendo eShop.
+    </p>
+    <div class="status-grid">
+      <div class="status-card good">
+        <h3>Steam</h3>
+        <p>Official store page confirmed</p>
+        <p style="margin-top: 4px;"><a href={SITE.steamUrl} style="color: var(--accent); font-size: 11px;">View on Steam →</a></p>
+      </div>
+      <div class="status-card good">
+        <h3>Xbox</h3>
+        <p>Xbox store page confirmed</p>
+        <p style="margin-top: 4px;"><a href="https://www.xbox.com/games/store/screenbound/9n46x7gvdjzl" style="color: var(--accent); font-size: 11px;">View on Xbox →</a></p>
+      </div>
+      <div class="status-card good">
+        <h3>PlayStation</h3>
+        <p>PlayStation store page confirmed</p>
+        <p style="margin-top: 4px;"><a href="https://store.playstation.com/concept/10010649" style="color: var(--accent); font-size: 11px;">View on PlayStation →</a></p>
+      </div>
+      <div class="status-card warn">
+        <h3>Nintendo Switch</h3>
+        <p>Press reports mention Switch; direct eShop confirmation pending</p>
+        <p>Claim ID: screenbound-platform-001</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- What we don't know yet -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>What This Page Does NOT Confirm</h2>
+    </div>
+    <div class="can-cannot">
+      <div class="cannot-card">
+        <h3>✗ Not confirmed yet</h3>
+        <ul>
+          <li>Final release date (official store not re-checked today)</li>
+          <li>Nintendo Switch eShop listing (only press mention)</li>
+          <li>Game price on any platform</li>
+          <li>Exact day-one patch or update status</li>
+          <li>Platform-specific features or performance modes</li>
+          <li>Demo availability beyond Steam</li>
+        </ul>
+      </div>
+      <div class="can-card">
+        <h3>✓ Confirmed</h3>
+        <ul>
+          <li>Steam store page exists with game listing</li>
+          <li>Xbox store page confirmed</li>
+          <li>PlayStation store page confirmed</li>
+          <li>Press reports September 10, 2026 launch (unverified)</li>
+          <li>Published by Crescent Moon Games</li>
+          <li>Developed by Those Dang Games</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- How to verify yourself -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>How to Verify the Current Status Yourself</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 14px;">
+      If you need the most current release date or platform availability, check these official sources directly:
+    </p>
+    <div class="check-list">
+      <div class="check-item done">
+        <div class="check-num">1</div>
+        <div class="check-text">
+          <strong>Official website</strong>
+          <p><a href={SITE.officialUrl} style="color: var(--accent);">{SITE.officialUrl}</a> — primary official source</p>
+        </div>
+        <span class="check-badge good">Check first</span>
+      </div>
+      <div class="check-item done">
+        <div class="check-num">2</div>
+        <div class="check-text">
+          <strong>Steam store page</strong>
+          <p><a href={SITE.steamUrl} style="color: var(--accent);">{SITE.steamUrl}</a> — most reliable for PC release date</p>
+        </div>
+        <span class="check-badge good">Most reliable</span>
+      </div>
+      <div class="check-item done">
+        <div class="check-num">3</div>
+        <div class="check-text">
+          <strong>Xbox store</strong>
+          <p>xbox.com/games/store/screenbound/9n46x7gvdjzl</p>
+        </div>
+        <span class="check-badge good">Confirmed</span>
+      </div>
+      <div class="check-item done">
+        <div class="check-num">4</div>
+        <div class="check-text">
+          <strong>PlayStation store</strong>
+          <p>store.playstation.com/concept/10010649</p>
+        </div>
+        <span class="check-badge good">Confirmed</span>
+      </div>
+      <div class="check-item pending">
+        <div class="check-num">5</div>
+        <div class="check-text">
+          <strong>Nintendo eShop</strong>
+          <p>Search "Screenbound" directly on Nintendo eShop — not yet independently confirmed</p>
+        </div>
+        <span class="check-badge warn">Unconfirmed</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Related -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Related Pages</h2>
+    </div>
+    <div class="link-list">
+      <a class="link-item" href="/screenbound-demo-guide/">
+        <div class="link-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+        </div>
+        <div>
+          <strong>Demo Guide</strong>
+          <p>Demo exists on Steam — download and play the current demo</p>
+        </div>
+      </a>
+      <a class="link-item" href="/sources/">
+        <div class="link-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </div>
+        <div>
+          <strong>Sources</strong>
+          <p>Full source trust explanation and methodology</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</Base>

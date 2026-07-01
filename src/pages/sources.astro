@@ -1,0 +1,136 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Sources" description="Source trust information for Screenbound Compass — explains what is official, what is press, and what is lead-only.">
+  <div class="panel hero">
+    <span class="eyebrow"><span class="dot"></span> Trust Info</span>
+    <h1>Sources &amp;<br/>Trust Levels</h1>
+    <p class="lead">Every fact on this site is backed by a source with a known access level. This page explains the methodology.</p>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Source Levels</h2>
+    </div>
+    <div class="status-grid" style="margin-bottom: 14px;">
+      <div class="status-card good">
+        <h3>A — Official</h3>
+        <p>Official website, official platform store pages, official API, official developer posts. Highest confidence.</p>
+      </div>
+      <div class="status-card info">
+        <h3>B — Licensed Data</h3>
+        <p>Platforms with clear API terms, licensed databases. High confidence where applicable.</p>
+      </div>
+      <div class="status-card warn">
+        <h3>C — Community Lead</h3>
+        <p>Press articles, YouTube, Reddit, Discord. Used as cross-check or lead only. Not published as standalone fact.</p>
+      </div>
+      <div class="status-card bad">
+        <h3>D — Blocked</h3>
+        <p>Sources requiring login bypass, CAPTCHA, Cloudflare, or rate-limit circumvention. Never used.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Sources Used on This Site</h2>
+    </div>
+
+    <div class="source-card">
+      <h3>Official Sources (A-level)</h3>
+      <div class="source-row">
+        <strong>Official website</strong>
+        <span><a href="https://screenboundgame.com/" style="color: var(--accent);">screenboundgame.com</a> · screenbound-official-site · Core mechanic, publisher/developer identity</span>
+      </div>
+      <div class="source-row">
+        <strong>Steam store page</strong>
+        <span><a href="https://store.steampowered.com/app/2805070/Screenbound/" style="color: var(--accent);">store.steampowered.com/app/2805070</a> · screenbound-steam-store · Game identity, tags, description</span>
+      </div>
+      <div class="source-row">
+        <strong>Steam demo page</strong>
+        <span><a href="https://store.steampowered.com/app/4796120/Screenbound_Demo/" style="color: var(--accent);">store.steampowered.com/app/4796120</a> · screenbound-steam-demo · Demo existence, release date, supported languages</span>
+      </div>
+      <div class="source-row">
+        <strong>Xbox store page</strong>
+        <span>xbox.com/games/store/screenbound/9n46x7gvdjzl · screenbound-xbox-store · Platform presence</span>
+      </div>
+      <div class="source-row">
+        <strong>PlayStation store page</strong>
+        <span>store.playstation.com/concept/10010649 · screenbound-playstation-store · Platform presence</span>
+      </div>
+      <div class="source-row">
+        <strong>Steam Community</strong>
+        <span>steamcommunity.com/app/2805070 · screenbound-steam-community · Official developer/publisher posts · C-level for community replies</span>
+      </div>
+    </div>
+
+    <div class="source-card">
+      <h3>Press Sources (C-level — leads and cross-check only)</h3>
+      <div class="source-row">
+        <strong>Gematsu</strong>
+        <span><a href="https://www.gematsu.com/2026/06/screenbound-launches-september-10" style="color: var(--accent);">gematsu.com/2026/06/screenbound-launches-september-10</a> · screenbound-gematsu-2026-06 · Release date (needs official re-check)</span>
+      </div>
+      <div class="source-row">
+        <strong>Engadget</strong>
+        <span><a href="https://www.engadget.com/gaming/screenbound-is-coming-to-pc-xbox-playstation-and-switch-on-september-10-170049719.html" style="color: var(--accent);">engadget.com same article</a> · screenbound-engadget-2026-06 · Cross-check for release date</span>
+      </div>
+      <div class="source-row">
+        <strong>GamesRadar preview</strong>
+        <span><a href="https://www.gamesradar.com/games/platformer/one-of-2026s-coolest-games-asks-what-if-you-played-a-3d-and-a-2d-platformer-at-the-same-time-and-it-absolutely-ruled-until-i-got-stuck-on-the-first-hard-puzzle/" style="color: var(--accent);">gamesradar.com</a> · screenbound-gamesradar-preview · Player pain: attention split, puzzle friction. Lead only — do not copy structure.</span>
+      </div>
+      <div class="source-row">
+        <strong>SteamDB</strong>
+        <span>steamdb.info/app/4796120/ · screenbound-steamdb-demo · Unofficial database. Demand signal only — not standalone evidence.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>What We Never Do</h2>
+    </div>
+    <div class="can-cannot">
+      <div class="cannot-card">
+        <h3>✗ Never</h3>
+        <ul>
+          <li>Copy walkthrough structure or puzzle steps from YouTube or other guides</li>
+          <li>Extract exact key bindings or button layouts from third-party sources</li>
+          <li>Use Reddit or Discord posts as confirmed facts</li>
+          <li>Publish "best" tier lists, builds, or class rankings</li>
+          <li>Use screenshots from YouTube videos, press kits, or official media</li>
+          <li>Access sources requiring login bypass, CAPTCHA, or Cloudflare</li>
+        </ul>
+      </div>
+      <div class="can-card">
+        <h3>✓ Always</h3>
+        <ul>
+          <li>Cite official site and store pages for game identity and mechanics</li>
+          <li>Mark press-derived facts as "needs official re-check"</li>
+          <li>Mark control/puzzle specifics as "not hands-on tested"</li>
+          <li>Explain the source level for every published claim</li>
+          <li>Re-check release date claims against official stores before treating as fact</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>How to Verify Claims Yourself</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7; margin-bottom: 14px;">
+      Every claim on this site can be traced back to a source listed above. To verify a specific claim:
+    </p>
+    <ol style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 14px; padding-left: 20px; display: grid; gap: 8px;">
+      <li>Find the claim ID in the claims.yaml registry (not published publicly)</li>
+      <li>Find the source ID in source-log.csv</li>
+      <li>Access the source URL directly</li>
+      <li>Compare the published claim against the source content</li>
+    </ol>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7;">
+      If you find a discrepancy, please submit a correction via the contact page with the specific claim ID and the official source URL.
+    </p>
+  </div>
+</Base>

@@ -1,0 +1,266 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+import { GAME_IDENTITY, DEMO_STATUS } from '../data/claims';
+---
+
+<Base title="Demo Guide" description="What Screenbound is, how the 2D/3D Qboy mechanic works, and what the Steam demo contains — from official sources only.">
+  <div class="evidence-badge" style="margin-bottom: 20px;">
+    <span class="dot good"></span>
+    <strong>Unofficial Guide</strong>
+    <span>·</span>
+    <span>Source-backed</span>
+    <span>·</span>
+    <span>Not hands-on tested</span>
+    <span>·</span>
+    <span>Last checked {SITE.lastChecked}</span>
+    <span>·</span>
+    <span>Version: pre-release demo</span>
+  </div>
+
+  <div class="panel hero">
+    <span class="eyebrow"><span class="dot"></span> Demo Hub</span>
+    <h1>Screenbound<br/>Demo Guide</h1>
+    <p class="lead">A concise, source-backed explanation of Screenbound's core concept, the Qboy mechanic, and what the Steam demo contains. No walkthrough routes, no puzzle solutions.</p>
+  </div>
+
+  <!-- What is Screenbound -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>What is Screenbound?</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 14px;">
+      <strong style="color: var(--text);">{GAME_IDENTITY.name}</strong> is a game published by <strong style="color: var(--text);">{GAME_IDENTITY.publisher}</strong> and developed by <strong style="color: var(--text);">{GAME_IDENTITY.developer}</strong>. It is described as combining a 3D first-person world with a connected 2D handheld game world.
+    </p>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75;">
+      The game features environmental puzzles, platforming, enemies, tools or skills, and secrets — according to the official Steam store description. The core twist is that the 3D world and the 2D handheld world (called the Qboy) are linked: your movement and puzzle-solving affect both simultaneously.
+    </p>
+    <div class="answer-strip" style="margin-top: 16px;">
+      <div class="answer-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      </div>
+      <div>
+        <strong>Source: official Steam store and screenboundgame.com</strong>
+        <span>Claim IDs: screenbound-identity-001, screenbound-mechanic-001, screenbound-content-001</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- The Qboy Mechanic -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>The Qboy: 2D + 3D Mechanic</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 16px;">
+      The defining feature of Screenbound is the <strong style="color: var(--text);">Qboy</strong> — a 2D handheld game world that mirrors and connects to the 3D first-person world. As you move and solve puzzles in one, the other responds. This is not a gimmick overlay; the official description presents it as a unified puzzle-solving system.
+    </p>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 16px;">
+      The 3D world appears to be explored from a first-person perspective. The Qboy 2D world is a connected handheld device within the game — think of it as carrying a Game Boy-style screen that reflects a slice of the 3D world in 2D. Both must be considered when solving environmental puzzles.
+    </p>
+    <div class="status-grid">
+      <div class="status-card info">
+        <h3>3D World</h3>
+        <p>First-person 3D environment — platforming, exploration, enemies</p>
+      </div>
+      <div class="status-card info">
+        <h3>Qboy 2D World</h3>
+        <p>Connected 2D handheld view — mirrors puzzles from a different angle</p>
+      </div>
+      <div class="status-card good full">
+        <h3>Linked System</h3>
+        <p>Movement and puzzle solving are connected between both worlds</p>
+      </div>
+    </div>
+    <div class="answer-strip" style="margin-top: 16px;">
+      <div class="answer-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      </div>
+      <div>
+        <strong>Claim IDs: screenbound-mechanic-001, screenbound-mechanic-002, screenbound-mechanic-003</strong>
+        <span>Source: official site and Steam store page</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Demo Status -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Steam Demo</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 14px;">
+      An official Steam demo for Screenbound was released on <strong style="color: var(--text);">{DEMO_STATUS.demoReleased}</strong>. It has its own Steam store page and can be downloaded by any Steam user.
+    </p>
+    <div class="status-grid" style="margin-bottom: 14px;">
+      <div class="status-card good">
+        <h3>Demo Exists</h3>
+        <p>Official Steam demo page confirmed</p>
+      </div>
+      <div class="status-card info">
+        <h3>Demo Released</h3>
+        <p>{DEMO_STATUS.demoReleased}</p>
+      </div>
+      <div class="status-card info full">
+        <h3>Download Count Note</h3>
+        <p>An official Steam Community post reported more than 21,000 demo downloads (source: screenbound-demo-002). This figure is from a community post, not an official announcement — treat as a demand signal only.</p>
+      </div>
+    </div>
+    <p style="font-size: 13px; color: var(--quiet);">
+      <strong>Note:</strong> This site has not played the demo yet. Specific controls, puzzle sequences, and in-game prompts are marked as pending verification until hands-on testing.
+    </p>
+    <div class="answer-strip" style="margin-top: 14px;">
+      <div class="answer-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      </div>
+      <div>
+        <strong>Demo page:</strong>
+        <a href={SITE.steamDemoUrl} style="color: var(--accent);">{SITE.steamDemoUrl}</a>
+        <span> · Claim IDs: screenbound-demo-001, screenbound-demo-002, screenbound-demo-003</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Demo Help Checklist -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Demo Help Checklist</h2>
+      <p>Before assuming a puzzle is bugged or unsolvable, check these systematically.</p>
+    </div>
+    <div class="demo-checklist">
+      <div class="demo-check-item">
+        <div>
+          <strong>1. Check the 3D world</strong>
+          <p>Confirm the obstacle or puzzle element exists in the 3D first-person view.</p>
+        </div>
+        <span class="check-badge info">Always start here</span>
+      </div>
+      <div class="demo-check-item">
+        <div>
+          <strong>2. Check the Qboy 2D world</strong>
+          <p>The 2D Qboy view may show a different angle or a linked element you missed in 3D.</p>
+        </div>
+        <span class="check-badge info">Key to Screenbound</span>
+      </div>
+      <div class="demo-check-item">
+        <div>
+          <strong>3. Check Qboy position</strong>
+          <p>The Qboy world responds to your position in the 3D world. Moving between areas changes what the Qboy shows.</p>
+        </div>
+        <span class="check-badge info">Mechanic core</span>
+      </div>
+      <div class="demo-check-item">
+        <div>
+          <strong>4. Review controls and settings</strong>
+          <p>If movement feels wrong, check whether keyboard or controller bindings differ from default.</p>
+        </div>
+        <span class="check-badge warn">Needs playtest</span>
+      </div>
+      <div class="demo-check-item">
+        <div>
+          <strong>5. Identify the puzzle type</strong>
+          <p>Is this a movement puzzle, a timing puzzle, an enemy encounter, or a hidden path? Knowing the type helps narrow the solution approach.</p>
+        </div>
+        <span class="check-badge warn">Needs playtest</span>
+      </div>
+      <div class="demo-check-item">
+        <div>
+          <strong>6. Check external walkthroughs only as a last resort</strong>
+          <p>If still stuck after checking all above, search for YouTube or community posts. Do not copy exact routes — use them to identify which world/angle you missed.</p>
+        </div>
+        <span class="check-badge warn">Community lead only</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- What the demo is NOT -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>What this page does NOT contain</h2>
+    </div>
+    <div class="can-cannot">
+      <div class="cannot-card">
+        <h3>✗ Not published here</h3>
+        <ul>
+          <li>Exact puzzle solutions or step-by-step routes</li>
+          <li>Best or fastest route through the demo</li>
+          <li>All secrets and hidden collectibles</li>
+          <li>Tested key bindings or controller layouts</li>
+          <li>Screenshots from the demo</li>
+          <li>Copied YouTube walkthrough structure</li>
+        </ul>
+      </div>
+      <div class="can-card">
+        <h3>✓ Published here</h3>
+        <ul>
+          <li>Official game identity and publisher/developer</li>
+          <li>Core mechanic: 3D + Qboy 2D linked system</li>
+          <li>Demo existence and release date (from Steam)</li>
+          <li>Official feature description (puzzles, platforming, enemies, secrets)</li>
+          <li>Demo help checklist (meta-level, not solutions)</li>
+          <li>Source trust levels for every fact</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Source Reference -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Sources</h2>
+    </div>
+    <div class="source-card">
+      <h3>Facts on this page come from</h3>
+      <div class="source-row">
+        <strong>Official site</strong>
+        <span><a href={SITE.officialUrl} style="color: var(--accent);">{SITE.officialUrl}</a> — screenbound-official-site · A-level</span>
+      </div>
+      <div class="source-row">
+        <strong>Steam store</strong>
+        <span><a href={SITE.steamUrl} style="color: var(--accent);">{SITE.steamUrl}</a> — screenbound-steam-store · A-level</span>
+      </div>
+      <div class="source-row">
+        <strong>Steam demo</strong>
+        <span><a href={SITE.steamDemoUrl} style="color: var(--accent);">{SITE.steamDemoUrl}</a> — screenbound-steam-demo · A-level</span>
+      </div>
+      <div class="source-row">
+        <strong>Community post</strong>
+        <span>21,000+ downloads reported — screenbound-demo-002 · C-level (lead only)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Related Pages -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Related Pages</h2>
+    </div>
+    <div class="link-list">
+      <a class="link-item" href="/screenbound-controls-qboy-setup/">
+        <div class="link-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8"/></svg>
+        </div>
+        <div>
+          <strong>Controls &amp; Qboy Setup</strong>
+          <p>Control overview and Qboy setup — source-backed, not yet tested</p>
+        </div>
+      </a>
+      <a class="link-item" href="/screenbound-beginner-tips/">
+        <div class="link-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <div>
+          <strong>Beginner Tips</strong>
+          <p>Spoiler-light tips from official mechanics and player-pain leads</p>
+        </div>
+      </a>
+      <a class="link-item" href="/screenbound-release-date-platforms/">
+        <div class="link-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </div>
+        <div>
+          <strong>Release &amp; Platforms</strong>
+          <p>Planned launch date and confirmed platform presence</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</Base>

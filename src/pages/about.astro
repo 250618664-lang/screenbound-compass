@@ -1,0 +1,147 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+---
+
+<Base title="About" description="About Screenbound Compass — unofficial helper, content boundaries, and correction contact.">
+  <div class="panel hero">
+    <span class="eyebrow"><span class="dot"></span> Unofficial Helper</span>
+    <h1>About This<br/>Helper</h1>
+    <p class="lead">A source-safe, player-focused helper for Screenbound. Not affiliated with Crescent Moon Games, Those Dang Games, or any platform holder.</p>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>What this site is</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7; margin-bottom: 16px;">
+      <strong style="color: var(--text);">{SITE.title}</strong> is an unofficial player helper built to answer common Screenbound questions using only source-backed information. It targets players who want to understand the game, the demo, and its mechanics before or during playing — without being misled by unverified tier lists, copied walkthroughs, or invented "best" rankings.
+    </p>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7;">
+      Screenbound is published by <strong style="color: var(--text);">{SITE.publisher}</strong> and developed by <strong style="color: var(--text);">{SITE.developer}</strong>. This site does not speak for either company.
+    </p>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Content boundaries</h2>
+      <p>These rules are followed on every page.</p>
+    </div>
+    <div class="can-cannot">
+      <div class="can-card">
+        <h3>✓ We publish</h3>
+        <ul>
+          <li>Official source facts (game identity, publisher/developer, core mechanic)</li>
+          <li>Demo status and Steam demo page existence</li>
+          <li>Clear "not hands-on tested" labels for unverified information</li>
+          <li>Links to official Steam, Xbox, PlayStation store pages</li>
+          <li>Source trust levels for every published fact</li>
+          <li>Correction contact for verified updates</li>
+        </ul>
+      </div>
+      <div class="cannot-card">
+        <h3>✗ We never publish</h3>
+        <ul>
+          <li>Exact puzzle solutions or step-by-step walkthrough routes</li>
+          <li>Tested key bindings or controller layouts (not yet played)</li>
+          <li>Best route, fastest route, or all secrets</li>
+          <li>Tier list, best build, or best class</li>
+          <li>Active codes or working code values</li>
+          <li>Official screenshots, Steam capsule art, or media assets</li>
+          <li>Copied YouTube walkthrough structure or step sequences</li>
+          <li>Unlicensed images or video frames</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Why some things say "not hands-on tested"</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7; margin-bottom: 14px;">
+      This site has not played the Screenbound demo yet. Many game guide sites publish control schemes, puzzle solutions, and route information copied from YouTube videos or other guides. We do not do this because:
+    </p>
+    <ul style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 14px; padding-left: 20px; display: grid; gap: 8px;">
+      <li>Copied walkthrough structures are not original and can contain errors</li>
+      <li>Key bindings and controls change between demo builds</li>
+      <li>Puzzle solutions from videos do not teach the underlying mechanic</li>
+      <li>Best route / all secrets claims require systematic in-game verification</li>
+    </ul>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7;">
+      We prefer to say "not verified" and explain what official sources confirm, rather than fill gaps with unverified community content.
+    </p>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Site status</h2>
+    </div>
+    <div class="status-grid">
+      <div class="status-card warn">
+        <h3>Fast-Test v0.1</h3>
+        <p>First launch version. Pages are limited to source-verifiable information. Not hands-on tested.</p>
+      </div>
+      <div class="status-card good">
+        <h3>No Ads</h3>
+        <p>No advertisements. Free source-verified reference.</p>
+      </div>
+      <div class="status-card good">
+        <h3>No Analytics</h3>
+        <p>No tracking scripts, cookies, or analytics installed.</p>
+      </div>
+      <div class="status-card info">
+        <h3>Open Sources</h3>
+        <p>Every fact links back to its source. Sources are explained on the Sources page.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Corrections and contact</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7; margin-bottom: 14px;">
+      If you found incorrect information, an outdated fact, or believe something was published without sufficient source support, please reach out. We verify all corrections against official sources before updating.
+    </p>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.7;">
+      If you have played the demo and can contribute verified control observations or tested puzzle notes, we welcome contributions. All submissions are verified against the current demo build before publishing.
+    </p>
+    <p style="font-size: 13px; color: var(--quiet); margin-top: 14px;">
+      Last updated: {SITE.lastChecked} · Game facts verified against official sources listed in claims.yaml
+    </p>
+  </div>
+
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Quick links</h2>
+    </div>
+    <div class="link-list">
+      <a class="link-item" href="/">
+        <div class="link-icon">🏠</div>
+        <div>
+          <strong>Home — Task Hub</strong>
+          <p>Main entry point with all page links</p>
+        </div>
+      </a>
+      <a class="link-item" href="/screenbound-demo-guide/">
+        <div class="link-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+        </div>
+        <div>
+          <strong>Demo Guide</strong>
+          <p>Core mechanic and demo help checklist</p>
+        </div>
+      </a>
+      <a class="link-item" href="/sources/">
+        <div class="link-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </div>
+        <div>
+          <strong>Source Trust Info</strong>
+          <p>Full source explanation and methodology</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</Base>

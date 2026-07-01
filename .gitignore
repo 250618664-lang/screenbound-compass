@@ -1,0 +1,25 @@
+dist/
+.astro/
+node_modules/
+.env
+.env.local
+.env.*.local
+.DS_Store
+.vscode/settings.json
+
+# Private evidence packages — never upload
+/research/
+/runs/
+/data/
+/.agents/
+
+# Project root markdown files
+/*.md
+!README.md
+
+# Site planning files — keep local only
+/SITE-BRIEF.md
+/keyword-map.csv
+/url-plan.csv
+/internal-links.md
+/launch-scope.md

@@ -1,0 +1,190 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+---
+
+<Base title="Beginner Tips" description="Screenbound beginner tips based on official mechanics and player-pain leads — spoiler-light, not yet playtested.">
+  <div class="evidence-badge" style="margin-bottom: 20px;">
+    <span class="dot warn"></span>
+    <strong>Unofficial Guide</strong>
+    <span>·</span>
+    <span>Partial: official mechanics + player leads</span>
+    <span>·</span>
+    <span>NOT hands-on tested</span>
+    <span>·</span>
+    <span>Specific tips need demo playtest</span>
+    <span>·</span>
+    <span>Last checked {SITE.lastChecked}</span>
+    <span>·</span>
+    <span>Version: pre-release demo</span>
+  </div>
+
+  <div class="panel hero">
+    <span class="eyebrow"><span class="dot warn"></span> Beginner Tips</span>
+    <h1>Beginner Tips</h1>
+    <p class="lead">Spoiler-light tips based on official mechanics and confirmed player confusion points. These are logical deductions from how the dual-world system works — not verified in-game steps.</p>
+  </div>
+
+  <!-- Core Tip: Two Worlds, One Problem -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>The #1 Thing to Remember</h2>
+    </div>
+    <div class="answer-strip">
+      <div class="answer-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+      </div>
+      <div>
+        <strong>Almost every puzzle requires checking both worlds.</strong>
+        <span>If you are stuck in the 3D world, look at the Qboy 2D view. If you are stuck in the Qboy view, consider what you might be missing in the 3D world.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tip 1 -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>1. Do not treat the 3D world as the "real" world</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 14px;">
+      New players often assume the 3D first-person view is the primary game space and the Qboy 2D view is supplementary. In Screenbound, both are equally primary. A puzzle that seems impossible in 3D may have its solution entirely in the Qboy world, or require coordinating actions across both simultaneously.
+    </p>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75;">
+      <strong style="color: var(--text);">What to do:</strong> When you enter a new area, take a moment to observe both worlds before committing to actions in either one.
+    </p>
+  </div>
+
+  <!-- Tip 2 -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>2. Qboy position changes with your 3D position</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 14px;">
+      The Qboy world is not a static window — it reflects the 3D world from a different perspective, and what it shows changes as you move. If the Qboy view is not showing what you need, try moving through the 3D space to different positions and re-checking.
+    </p>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75;">
+      <strong style="color: var(--text);">What to do:</strong> If a puzzle element is visible in 3D but not in Qboy, change your position in the 3D world. If it is visible in Qboy but not 3D, you may need to move to a different vantage point.
+    </p>
+  </div>
+
+  <!-- Tip 3 -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>3. Environmental observation matters more than reaction speed</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 14px;">
+      The official description mentions "environmental puzzles, platforming, enemies, tools or skills, and secrets." For environmental puzzles specifically, the game rewards careful observation over fast reflexes. Before attempting any platforming sequence or enemy encounter, scan the environment in both 3D and Qboy views.
+    </p>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75;">
+      <strong style="color: var(--text);">What to do:</strong> Pause before jumping. Check what is above, below, and around the corner in both worlds before committing to a movement.
+    </p>
+  </div>
+
+  <!-- Tip 4 -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>4. The demo tutorial likely introduces worlds one at a time</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 14px;">
+      Most dual-mechanic games introduce one system at a time before requiring simultaneous use. The Screenbound demo (released June 5, 2025) probably starts by teaching you the 3D world first, then the Qboy world, before combining them. Do not assume you need to use both worlds simultaneously from the start.
+    </p>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75;">
+      <strong style="color: var(--text);">What to do:</strong> If the dual-world mechanic feels overwhelming early in the demo, it may be intentional — follow the tutorial prompts and let the game guide you through each system before expecting to use them together.
+    </p>
+  </div>
+
+  <!-- Tip 5 -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>5. Secrets are mentioned in official descriptions — look for hidden paths</h2>
+    </div>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 14px;">
+      The official Steam description explicitly mentions "secrets" as a game feature. In dual-world games, secrets are often hidden in plain sight — visible in one world but not the other, or requiring a specific action in one world to reveal something in the other.
+    </p>
+    <p style="font-size: 14px; color: var(--muted); line-height: 1.75;">
+      <strong style="color: var(--text);">What to do:</strong> If an area seems complete but you have not found a secret, try checking the alternate world. Hidden platforms, invisible walls, or locked doors in 3D may have corresponding visible elements in the Qboy view.
+    </p>
+  </div>
+
+  <!-- What this page is NOT -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>What This Page Does NOT Contain</h2>
+    </div>
+    <div class="can-cannot">
+      <div class="cannot-card">
+        <h3>✗ Not published here</h3>
+        <ul>
+          <li>Specific puzzle solutions or step-by-step routes</li>
+          <li>Exact platform locations or hidden collectible positions</li>
+          <li>Enemy patterns or boss fight strategies</li>
+          <li>Specific skill or tool unlock sequences</li>
+          <li>Exact timing windows for platforming jumps</li>
+          <li>Copied walkthrough structures from YouTube or other guides</li>
+        </ul>
+      </div>
+      <div class="can-card">
+        <h3>✓ Published here</h3>
+        <ul>
+          <li>Conceptual tips based on official dual-world mechanic description</li>
+          <li>Logical deductions about how dual-world puzzles typically work</li>
+          <li>Player-pain leads from press previews about attention split</li>
+          <li>Clear labels marking all tips as untested</li>
+          <li>Explicit connection to the Qboy mechanic (screenbound-mechanic-001/002/003)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Source note -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Sources</h2>
+    </div>
+    <p style="font-size: 13px; color: var(--quiet); margin-bottom: 12px;">
+      Tips on this page are based on official source material and press previews, not hands-on testing. They are intended as logical starting points for a new player, not verified walkthrough steps.
+    </p>
+    <div class="source-card">
+      <h3>Sources used</h3>
+      <div class="source-row">
+        <strong>Core mechanic</strong>
+        <span>Official site + Steam store — screenbound-mechanic-001/002/003 · A-level</span>
+      </div>
+      <div class="source-row">
+        <strong>Content scope</strong>
+        <span>Steam store description — screenbound-content-001 · A-level</span>
+      </div>
+      <div class="source-row">
+        <strong>Player pain lead</strong>
+        <span>GamesRadar preview (attention split, puzzle friction) — screenbound-gamesradar-preview · C-level lead only</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Related -->
+  <div class="panel section">
+    <div class="section-head">
+      <h2>Related Pages</h2>
+    </div>
+    <div class="link-list">
+      <a class="link-item" href="/screenbound-demo-guide/">
+        <div class="link-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+        </div>
+        <div>
+          <strong>Demo Guide</strong>
+          <p>Core mechanic explanation and demo help checklist</p>
+        </div>
+      </a>
+      <a class="link-item" href="/screenbound-controls-qboy-setup/">
+        <div class="link-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8"/></svg>
+        </div>
+        <div>
+          <strong>Controls &amp; Qboy Setup</strong>
+          <p>Control overview and pre-demo setup checklist</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</Base>
